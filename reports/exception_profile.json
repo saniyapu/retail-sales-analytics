@@ -1,0 +1,64 @@
+{
+  "generated_at_utc": "2026-12-19T14:59:51.823677+00:00",
+  "categories": {
+    "total_products": 32951,
+    "products_missing_category": 610,
+    "products_without_translation": 13,
+    "untranslated_categories": {
+      "pc_gamer": 3,
+      "portateis_cozinha_e_preparadores_de_alimentos": 10
+    },
+    "products_with_empty_translation": 0,
+    "empty_translation_categories": {}
+  },
+  "reviews": {
+    "source_rows": 99224,
+    "exact_duplicate_rows": 0,
+    "rows_after_exact_deduplication": 99224,
+    "missing_review_ids": 0,
+    "missing_order_ids": 0,
+    "invalid_score_rows": 0,
+    "distinct_review_ids": 98410,
+    "repeated_review_id_count": 789,
+    "review_ids_shared_across_orders": 789,
+    "distinct_orders_with_reviews": 98673,
+    "orders_with_multiple_review_records": 547,
+    "maximum_review_records_per_order": 3,
+    "repeated_review_id_examples": {
+      "00130cbe1f9d422698c812ed8ded1919": 2,
+      "0115633a9c298b6a98bcbe4eee75345f": 2,
+      "0174caf0ee5964646040cd94e15ac95e": 2,
+      "017808d29fd1f942d97e50184dfb4c13": 2,
+      "0254bd905dc677a6078990aad3331a36": 2
+    },
+    "multiple_review_order_examples": {
+      "0035246a40f520710769010f752e7507": 2,
+      "013056cfe49763c6f66bda03396c5ee3": 2,
+      "0176a6846bcb3b0d3aa3116a9a768597": 2,
+      "02355020fd0a40a0d56df9f6ff060413": 2,
+      "029863af4b968de1e5d6a82782e662f5": 2
+    },
+    "shared_review_id_examples": {
+      "00130cbe1f9d422698c812ed8ded1919": [
+        "04a28263e085d399c97ae49e0b477efa",
+        "dfcdfc43867d1c1381bfaf62d6b9c195"
+      ],
+      "0115633a9c298b6a98bcbe4eee75345f": [
+        "0c9850b2c179c1ef60d2855e2751d1fa",
+        "78a4201f58af3463bdab842eea4bc801"
+      ],
+      "0174caf0ee5964646040cd94e15ac95e": [
+        "74db91e33b4e1fd865356c89a61abf1f",
+        "f93a732712407c02dce5dd5088d0f47b"
+      ],
+      "017808d29fd1f942d97e50184dfb4c13": [
+        "8daaa9e99d60fbba579cc1c3e3bfae01",
+        "b1461c8882153b5fe68307c46a506e39"
+      ],
+      "0254bd905dc677a6078990aad3331a36": [
+        "331b367bdd766f3d1cf518777317b5d9",
+        "5bf226cf882c5bf4247f89a97c86f273"
+      ]
+    }
+  }
+}

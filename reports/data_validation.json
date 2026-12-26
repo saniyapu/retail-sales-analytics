@@ -1,0 +1,131 @@
+{
+  "generated_at_utc": "2026-12-19T14:59:48.040724+00:00",
+  "scope": "Relational integrity; numeric and date checks come later.",
+  "row_counts": {
+    "customers": 99441,
+    "orders": 99441,
+    "items": 112650,
+    "payments": 103886,
+    "reviews": 99224,
+    "products": 32951,
+    "sellers": 3095,
+    "categories": 71
+  },
+  "unique_keys": {
+    "customers": {
+      "columns": [
+        "customer_id"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    },
+    "orders": {
+      "columns": [
+        "order_id"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    },
+    "items": {
+      "columns": [
+        "order_id",
+        "order_item_id"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    },
+    "payments": {
+      "columns": [
+        "order_id",
+        "payment_sequential"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    },
+    "products": {
+      "columns": [
+        "product_id"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    },
+    "sellers": {
+      "columns": [
+        "seller_id"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    },
+    "categories": {
+      "columns": [
+        "product_category_name"
+      ],
+      "missing_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "passed": true
+    }
+  },
+  "relationships": {
+    "orders.customer_id -> customers.customer_id": {
+      "missing_key_rows": 0,
+      "orphan_rows": 0,
+      "passed": true,
+      "severity": "error"
+    },
+    "items.order_id -> orders.order_id": {
+      "missing_key_rows": 0,
+      "orphan_rows": 0,
+      "passed": true,
+      "severity": "error"
+    },
+    "items.product_id -> products.product_id": {
+      "missing_key_rows": 0,
+      "orphan_rows": 0,
+      "passed": true,
+      "severity": "error"
+    },
+    "items.seller_id -> sellers.seller_id": {
+      "missing_key_rows": 0,
+      "orphan_rows": 0,
+      "passed": true,
+      "severity": "error"
+    },
+    "payments.order_id -> orders.order_id": {
+      "missing_key_rows": 0,
+      "orphan_rows": 0,
+      "passed": true,
+      "severity": "error"
+    },
+    "reviews.order_id -> orders.order_id": {
+      "missing_key_rows": 0,
+      "orphan_rows": 0,
+      "passed": true,
+      "severity": "error"
+    },
+    "products.product_category_name -> categories.product_category_name": {
+      "missing_key_rows": 610,
+      "orphan_rows": 13,
+      "passed": false,
+      "severity": "warning"
+    }
+  },
+  "warnings": [
+    "products.product_category_name -> categories.product_category_name",
+    "Review IDs contain missing or repeated values. Review aggregation needs an explicit policy."
+  ],
+  "review_id_profile": {
+    "columns": [
+      "review_id"
+    ],
+    "missing_key_rows": 0,
+    "duplicate_key_rows": 814,
+    "passed": false
+  },
+  "passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-19T15:00:06.514216+00:00",
+  "checks": {
+    "order_count_preserved": true,
+    "merchandise_total_preserved": true,
+    "freight_total_preserved": true,
+    "payment_total_preserved": true
+  },
+  "order_status_counts": {
+    "approved": 2,
+    "canceled": 625,
+    "created": 5,
+    "delivered": 96478,
+    "invoiced": 314,
+    "processing": 301,
+    "shipped": 1107,
+    "unavailable": 609
+  },
+  "delivered_summary": {
+    "orders": 96478,
+    "merchandise_sales_brl": 13221498.11,
+    "purchasing_customers": 93358,
+    "known_delivery_orders": 96470,
+    "late_orders": 6534
+  },
+  "exceptions": {
+    "chronology_exception_orders": 0,
+    "delivered_without_valid_lateness_measure": 8,
+    "delivered_without_items": 0,
+    "payment_reconciliation_exceptions_all_statuses": 1076
+  }
+}

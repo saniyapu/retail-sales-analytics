@@ -1,0 +1,230 @@
+{
+  "generated_at_utc": "2026-12-19T15:00:08.667626+00:00",
+  "currency": "BRL",
+  "sales_scope": "Delivered orders; merchandise excludes freight.",
+  "sales": {
+    "delivered_orders": 96478,
+    "merchandise_cents": 1322149811,
+    "merchandise_sales_brl": 13221498.11,
+    "average_order_value_brl": 137.04,
+    "first_delivered_purchase": "2016-09-15 12:16:38",
+    "last_delivered_purchase": "2018-08-29 15:00:37",
+    "known_delivery_orders": 96470,
+    "late_orders": 6534,
+    "late_delivery_pct": 6.77
+  },
+  "customers": {
+    "purchasing_customers": 93358,
+    "repeat_purchasers": 2801,
+    "repeat_purchase_pct": 3.0
+  },
+  "category_sales_reconciled": true,
+  "top_five_categories": [
+    {
+      "category_label": "health_beauty",
+      "category_status": "translated",
+      "items_sold": 9465,
+      "orders_containing_category": 8647,
+      "merchandise_cents": 123313172,
+      "merchandise_sales_brl": 1233131.72,
+      "freight_cents": 17895781
+    },
+    {
+      "category_label": "watches_gifts",
+      "category_status": "translated",
+      "items_sold": 5859,
+      "orders_containing_category": 5495,
+      "merchandise_cents": 116617698,
+      "merchandise_sales_brl": 1166176.98,
+      "freight_cents": 9815614
+    },
+    {
+      "category_label": "bed_bath_table",
+      "category_status": "translated",
+      "items_sold": 10953,
+      "orders_containing_category": 9272,
+      "merchandise_cents": 102343476,
+      "merchandise_sales_brl": 1023434.76,
+      "freight_cents": 20177450
+    },
+    {
+      "category_label": "sports_leisure",
+      "category_status": "translated",
+      "items_sold": 8431,
+      "orders_containing_category": 7530,
+      "merchandise_cents": 95485255,
+      "merchandise_sales_brl": 954852.55,
+      "freight_cents": 16340436
+    },
+    {
+      "category_label": "computers_accessories",
+      "category_status": "translated",
+      "items_sold": 7644,
+      "orders_containing_category": 6530,
+      "merchandise_cents": 88872461,
+      "merchandise_sales_brl": 888724.61,
+      "freight_cents": 14399916
+    }
+  ],
+  "delivery_review_comparison": [
+    {
+      "delivery_group": "Late",
+      "delivered_orders": 6534,
+      "reviewed_orders": 6381,
+      "average_order_review_score": 2.272,
+      "average_delivery_days": 33.95
+    },
+    {
+      "delivery_group": "On time",
+      "delivered_orders": 89936,
+      "reviewed_orders": 89443,
+      "average_order_review_score": 4.291,
+      "average_delivery_days": 11.004
+    },
+    {
+      "delivery_group": "Unknown delivery timing",
+      "delivered_orders": 8,
+      "reviewed_orders": 8,
+      "average_order_review_score": 4.5,
+      "average_delivery_days": null
+    }
+  ],
+  "payment_reconciliation": [
+    {
+      "order_status": "approved",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 2,
+      "net_difference_cents": 0,
+      "absolute_difference_cents": 0
+    },
+    {
+      "order_status": "canceled",
+      "reconciliation_group": "Difference with no item records",
+      "orders": 161,
+      "net_difference_cents": 3733787,
+      "absolute_difference_cents": 3733787
+    },
+    {
+      "order_status": "canceled",
+      "reconciliation_group": "Payments exceed merchandise plus freight",
+      "orders": 2,
+      "net_difference_cents": 3201,
+      "absolute_difference_cents": 3201
+    },
+    {
+      "order_status": "canceled",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 462,
+      "net_difference_cents": 0,
+      "absolute_difference_cents": 0
+    },
+    {
+      "order_status": "created",
+      "reconciliation_group": "Difference with no item records",
+      "orders": 5,
+      "net_difference_cents": 68810,
+      "absolute_difference_cents": 68810
+    },
+    {
+      "order_status": "delivered",
+      "reconciliation_group": "Difference with no payment records",
+      "orders": 1,
+      "net_difference_cents": -14346,
+      "absolute_difference_cents": 14346
+    },
+    {
+      "order_status": "delivered",
+      "reconciliation_group": "Payments below merchandise plus freight",
+      "orders": 39,
+      "net_difference_cents": -19908,
+      "absolute_difference_cents": 19908
+    },
+    {
+      "order_status": "delivered",
+      "reconciliation_group": "Payments exceed merchandise plus freight",
+      "orders": 260,
+      "net_difference_cents": 303122,
+      "absolute_difference_cents": 303122
+    },
+    {
+      "order_status": "delivered",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 96178,
+      "net_difference_cents": -66,
+      "absolute_difference_cents": 270
+    },
+    {
+      "order_status": "invoiced",
+      "reconciliation_group": "Difference with no item records",
+      "orders": 2,
+      "net_difference_cents": 14923,
+      "absolute_difference_cents": 14923
+    },
+    {
+      "order_status": "invoiced",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 312,
+      "net_difference_cents": 1,
+      "absolute_difference_cents": 1
+    },
+    {
+      "order_status": "processing",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 301,
+      "net_difference_cents": 0,
+      "absolute_difference_cents": 0
+    },
+    {
+      "order_status": "shipped",
+      "reconciliation_group": "Difference with no item records",
+      "orders": 1,
+      "net_difference_cents": 7773,
+      "absolute_difference_cents": 7773
+    },
+    {
+      "order_status": "shipped",
+      "reconciliation_group": "Payments exceed merchandise plus freight",
+      "orders": 2,
+      "net_difference_cents": 691,
+      "absolute_difference_cents": 691
+    },
+    {
+      "order_status": "shipped",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 1104,
+      "net_difference_cents": -2,
+      "absolute_difference_cents": 2
+    },
+    {
+      "order_status": "unavailable",
+      "reconciliation_group": "Difference with no item records",
+      "orders": 603,
+      "net_difference_cents": 12433902,
+      "absolute_difference_cents": 12433902
+    },
+    {
+      "order_status": "unavailable",
+      "reconciliation_group": "Within one-cent tolerance",
+      "orders": 6,
+      "net_difference_cents": 0,
+      "absolute_difference_cents": 0
+    }
+  ],
+  "interpretation_notes": [
+    "Repeat purchasing is measured within this historical dataset.",
+    "Monthly coverage can be incomplete at dataset boundaries.",
+    "Category order counts are not additive across categories.",
+    "Review comparisons describe associations, not causal effects.",
+    "Payment differences require investigation, not automatic deletion.",
+    "CSV empty numeric fields represent missing values, not zero."
+  ],
+  "exported_rows": {
+    "orders": 99441,
+    "monthly_sales": 23,
+    "state_performance": 27,
+    "category_performance": 74,
+    "customer_purchases": 93358,
+    "delivery_review_comparison": 3,
+    "payment_reconciliation": 17
+  }
+}
